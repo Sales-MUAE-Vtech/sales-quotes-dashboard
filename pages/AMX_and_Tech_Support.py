@@ -20,6 +20,10 @@ MONTH_CONFIG = {
     "October 2026": {
         "folder": "2026_October/AMX",
         "file_tag": "2026-Oct"
+    },
+    "November 2026": {
+        "folder": "2026_November/AMX",
+        "file_tag": "2026-Nov"
     }
 }
 
